@@ -111,4 +111,4 @@ IDL> oWin = MrSim_eMap(bin_center[0], bin_center[1], bin_hsize, bin_vsize, $
 
 You will notice the `IM_WIN`, `IM_NAME`, and `C_NAME` keywords. These are used to create a 2D overview image of the desired quantity (`'Dng_e'` in this case) with white boxes indicating where the distributions were taken. Contours of `'Ay'` are overlayed on the image. 
 
-![](https://www.dropbox.com/s/vky6iyelt0a4u50/asymm-scan-by0_t28_eMap_Dng_e_5x5_0367c00_loc5_1x1de_075bins.png?dl=0)
+![2D view of nongyrotropy with distribution functions highlighted.](https://www.dropbox.com/s/vky6iyelt0a4u50/asymm-scan-by0_t28_eMap_Dng_e_5x5_0367c00_loc5_1x1de_075bins.png?dl=0)
