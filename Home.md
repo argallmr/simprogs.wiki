@@ -91,22 +91,22 @@ Now for the example. Let us make an eMap of 25 distributions in a 5x5 grid, with
 type       = 'Vperp1-Vperp2'
 nBins      = 100
 bin_layout = [5,5]
-bin_center = [435, 2]
+bin_center = [367, 0]
 bin_hsize  = 0.5
 bin_vsize  = 0.5
 vgap       = 0.5
 hgap       = 0.5
 
 ;Create the eMap
-IDL> oWin = MrSim_eMap(type, bin_center[0], bin_center[1], bin_hsize, bin_vsize, $
-                       SIM_OBJECT = oSim, $
-                       NBINS      = nBins, $
-                       LAYOUT     = bin_layout, $
-                       HGAP       = hgap, $
-                       VGAP       = vgap, $
-                       IM_WIN     = cWin, $
-                       IM_NAME    = 'Dng_e', $
-                       C_NAME     = 'Ay')
+oWin = MrSim_eMap(type, bin_center[0], bin_center[1], bin_hsize, bin_vsize, $
+                  SIM_OBJECT = oSim, $
+                  NBINS      = nBins, $
+                   LAYOUT     = bin_layout, $
+                   HGAP       = hgap, $
+                   VGAP       = vgap, $
+                   IM_WIN     = cWin, $
+                   IM_NAME    = 'Dng_e', $
+                   C_NAME     = 'Ay')
 ```
 ![](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/asymm-scan-by0_t28_eMap_Vperp1-Vperp2_5x5_0367c00_loc5_1x1de_075bins.png)
 
