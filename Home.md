@@ -88,6 +88,7 @@ Now for the example. Let us make an eMap of 25 distributions in a 5x5 grid, with
 
 ```
 ;Describe the eMap
+type       = 'Vperp1-Vperp2'
 nBins      = 100
 bin_layout = [5,5]
 bin_center = [435, 2]
@@ -97,7 +98,7 @@ vgap       = 0.5
 hgap       = 0.5
 
 ;Create the eMap
-IDL> oWin = MrSim_eMap(bin_center[0], bin_center[1], bin_hsize, bin_vsize, $
+IDL> oWin = MrSim_eMap(type, bin_center[0], bin_center[1], bin_hsize, bin_vsize, $
                        SIM_OBJECT = oSim, $
                        NBINS      = nBins, $
                        LAYOUT     = bin_layout, $
@@ -107,8 +108,8 @@ IDL> oWin = MrSim_eMap(bin_center[0], bin_center[1], bin_hsize, bin_vsize, $
                        IM_NAME    = 'Dng_e', $
                        C_NAME     = 'Ay')
 ```
-![](https://www.dropbox.com/sh/c0eprq4zq7p3dwn/AAAe7gaSHeZaK1-JASjMLpNLa/simprogs?dl=0#lh:null-asymm-scan-by0_t28_eMap_Vperp1-Vperp2_5x5_0367c00_loc5_1x1de_075bins.png)
+![](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/asymm-scan-by0_t28_eMap_Vperp1-Vperp2_5x5_0367c00_loc5_1x1de_075bins.png)
 
 You will notice the `IM_WIN`, `IM_NAME`, and `C_NAME` keywords. These are used to create a 2D overview image of the desired quantity (`'Dng_e'` in this case) with white boxes indicating where the distributions were taken. Contours of `'Ay'` are overlayed on the image. 
 
-![2D view of nongyrotropy with distribution functions highlighted.](https://www.dropbox.com/s/vky6iyelt0a4u50/asymm-scan-by0_t28_eMap_Dng_e_5x5_0367c00_loc5_1x1de_075bins.png?dl=0)
+![2D view of nongyrotropy with distribution functions highlighted.](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/asymm-scan-by0_t28_eMap_Dng_e_5x5_0367c00_loc5_1x1de_075bins.png)
