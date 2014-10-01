@@ -49,7 +49,7 @@ IDL> oSim.XRANGE = [345,390]
 IDL> oSim.ZRANGE = [-10,8]
 ```
 
-This latter method of changing object properties is useful if you decide to focus on a different region or time-slice. If you want to view a different simulation, you will have to create a new simulation object. 
+This latter method of changing object properties is useful if you decide to focus on a different region or time-slice.
 
 ## Changing Simulations
 If you want to change to the `'Asymm-Scan/By1'` simulation, for example, use the `SetSim` method.
