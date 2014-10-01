@@ -31,6 +31,7 @@ For an array of distributions, you can also specify:
 * `LAYOUT`   - How the distributions in the arrays are distributed: [nCols, nRows]
 * `HGAP`     - Horizontal space between distributions.
 * `VGAP`     - Vertical space between distributions.
+* `V_VA`     - Normalize velocities to the ion Alfven speed instead of the speed of light.
 * `LOCATION` - Which bin is specified by `x` and `z`.
   * `1` - Upper-left
   * `2` - Upper-middle
@@ -56,8 +57,7 @@ vgap       = 0.5
 hgap       = 0.5
 
 ;Create the eMap
-oWin = MrSim_eMap(type, bin_center[0], bin_center[1], bin_hsize, bin_vsize, $
-                  SIM_OBJECT = oSim, $
+oWin = MrSim_eMap(oSim, type, bin_center[0], bin_center[1], bin_hsize, bin_vsize, $
                   NBINS      = nBins, $
                   LAYOUT     = bin_layout, $
                   HGAP       = hgap, $
@@ -66,7 +66,7 @@ oWin = MrSim_eMap(type, bin_center[0], bin_center[1], bin_hsize, bin_vsize, $
                   IM_NAME    = 'Dng_e', $
                   C_NAME     = 'Ay')
 ```
-![](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/asymm-scan-by0_t28_eMap_Vperp1-Vperp2_5x5_0367c00_loc5_1x1de_075bins.png)
+![eMap](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/asymm-scan-by0_t28_eMap_Vperp1-Vperp2_5x5_0367c00_loc5_1x1de_075bins.png)
 
 You will notice the `IM_WIN`, `IM_NAME`, and `C_NAME` keywords. These are used to create a 2D overview image of the desired quantity (`'Dng_e'` in this case) with white boxes indicating where the distributions were taken. Contours of `'Ay'` are overlayed on the image. 
 
