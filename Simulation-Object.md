@@ -76,6 +76,14 @@ When you are finished with the simulation object, make sure to destroy it to fre
 IDL> Obj_Destroy, oSim
 ```
 
+## Using the Object
+The simulation object is passed as the first parameter to the plotting functions. The plotting functions then use information stored within the object to display data. Again using `'Asymm-Scan/By0'` as an example:
+
+```
+oSim = MrSim_Create('Asymm-Scan/By0', 28, XRANGE=[345,390], ZRANGE=[-10,8])
+win  = MrSim_ColorSlab(oSim, 'By', C_NAME='Ay')
+```
+
 ## Forego the Object
 None of the plotting programs in the `SimProgs` library require a simulation object (but it is faster if you do). You can use any keyword accepted by `MrSim_Create` to setup the simulation to display data as you wish. As an example, I can create a 2D color plot with just the name (or number) of the simulation.
 
