@@ -1,22 +1,24 @@
 # Adding a Simulation
 
-Simulations can be added by editing `MrSim_Which.pro`. The primary procedure, `MrSim_Which`, has several helper functions within the file to return simulation-specific information. You must add information to each one of these programs in order for a new simulation to be recognized. The new information and where to add it is outlined in the table below. Once updated, all other programs should operate as normal.
+Each simulation has its own configuration program to provide information required by the simulation object. These programs are located in `MrSim_Which.pro` The `MrSim_Which` procedure (at the bottom of the file) determines which simulation is requested, then gathers the information by calling the appropriate function. To add a simulation, use other simulation programs (`MrSim_Which_*`) as a template, then create a new function near the top of the file in the same manner.
 
-Property     | Function                 | Description                                                 |
--------------|--------------------------|-------------------------------------------------------------|
-Name         | MrSim_Which              | Name of the simulation (usually related to its path).       |
-Number       | MrSim_Which              | Number of the simulation (consecutive, from last entry).    |
-Directory    | MrSim_Which              | Directory in which `.gda` moment and field data is stored.  |
-Dimension    | MrSim_Which              | Dimension of the simulation: `'2D'` or `'3D'`.              |
-Symmetric    | MrSim_Which              | Symmetric simulation? `'yes'` or `'no'`.                    |
-Binary_Info  | MrSim_Which_Binary_Info  | Path to the binary `info` file.                             |
-Ascii_Info   | MrSim_Which_Ascii_Info   | Path to the ASCII `info` file.                              |
-dt*w_ci      | MrSim_Which_dtxwci       | Time step between saves (see below)                         |
-eCountFactor | MrSim_Which_eCountFactor | Multiplication factor for electron counts (see below)       |
-eFile        | MrSim_Which_eFile        | Path to electron `.bin` file (see below).                   |
-fMapDir      | MrSim_Which_fMapDir      | Directory in which to find fMap files (see below).          |
+The following table shows the information provided by `MrSim_Which` to aid you in adding a new simulation.
 
-## Description of Properties
+Property     | Description                                                 |
+-------------|-------------------------------------------------------------|
+Name         | Name of the simulation (usually related to its path).       |
+Number       | Number of the simulation (consecutive, from last entry).    |
+Directory    | Directory in which `.gda` moment and field data is stored.  |
+Dimension    | Dimension of the simulation: `'2D'` or `'3D'`.              |
+Symmetric    | Symmetric simulation? `'yes'` or `'no'`.                    |
+Binary_Info  | Path to the binary `info` file.                             |
+Ascii_Info   | Path to the ASCII `info` file.                              |
+dt*w_ci      | Time step between saves (see below)                         |
+eCountFactor | Multiplication factor for electron counts (see below)       |
+eFile        | Path to electron `.bin` file (see below).                   |
+fMapDir      | Directory in which to find fMap files (see below).          |
+
+## More Details
 **dt*wci**
 
 Time interval between save points. It converts from the time-index `ti` -- time-slice within the `.gda` file -- and the actual simulation time (normalized by the ion cyclotron frequency) `twci`.
