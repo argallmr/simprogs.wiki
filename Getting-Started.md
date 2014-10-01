@@ -1,6 +1,6 @@
 # Setup SimProgs
 
-To be able to use SimProgs, you will need to modify your IDL path and download a couple dependencies. Below, I give three ways for modifying your path on Unix systems and provide links to the repositories you will need. For a more comprehensive explanation (that also covers Windows), see the [Coyote Graphics website](http://www.idlcoyote.com/code_tips/installcoyote.php).
+To be able to use SimProgs, you will need to modify your IDL path and download a couple dependencies. Below, I give three ways for modifying your path on Unix systems in the `bash` environment and provide links to the repositories you will need. For a more comprehensive explanation (that also covers Windows), see the [Coyote Graphics website](http://www.idlcoyote.com/code_tips/installcoyote.php).
 
 ## Modifying  Your IDL Path
 
