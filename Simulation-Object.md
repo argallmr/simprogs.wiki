@@ -111,5 +111,6 @@ IDL> win1 = MrSim_ColorSlab('Asymm-Large-2D-NEW', 'By', 18, $
 IDL> win2 = MrSim_ColorSlab(oSim, 'Jey', C_NAME='Ay')
 ```
 
-![By](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/asymm-large-2D-new_By_130x185_6z-4_ion_MP.png)
-![Jey](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/asymm-large-2D-new_Jey_130x185_6z-4_ion_MP.png)
+|  By | Jey |
+|:---:|:---:|
+|![By](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/asymm-large-2D-new_By_130x185_6z-4_ion_MP.png) | ![Jey](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/asymm-large-2D-new_Jey_130x185_6z-4_ion_MP.png) |
