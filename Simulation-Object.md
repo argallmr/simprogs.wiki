@@ -96,6 +96,8 @@ IDL> win = MrSim_ColorSlab('Asymm-Large-2D-NEW', 'By', 18, $
                            COORD_SYSTEM = 'Magnetopause')
 ```
 
+![Example using the simulation object to create a 2D color image](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/asymm-large-2D-new_By_130x185_6z-4_ion_MP.png)
+
 Another option is to use a plotting routine to create your simulation object for you. Then, the next time you want to plot, pass the already-configured object:
 
 ```
@@ -108,3 +110,6 @@ IDL> win1 = MrSim_ColorSlab('Asymm-Large-2D-NEW', 'By', 18, $
                             SIM_OBJECT = oSim)
 IDL> win2 = MrSim_ColorSlab(oSim, 'Jey', C_NAME='Ay')
 ```
+
+![By](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/asymm-large-2D-new_By_130x185_6z-4_ion_MP.png)
+![Jey](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/asymm-large-2D-new_Jey_130x185_6z-4_ion_MP.png)
