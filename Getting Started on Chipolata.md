@@ -14,5 +14,7 @@ You can copy and paste the following line into IDL or add it to your `'idl_start
 Alternatively, you can change your IDL_PATH variable to look like
 
 ```
+IDL_PATH='<IDL_DEFAULT>'
 IDL_PATH=$IDL_PATH:+/data1/simprogs/:+/data1/mrwindow/:+/data1/coyote/
+export IDL_PATH
 ```
