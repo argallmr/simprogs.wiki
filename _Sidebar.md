@@ -3,7 +3,7 @@
   * [On Chipolata](https://github.com/argallmr/simprogs/wiki/Getting-Started-on-Chipolata)
 * [The Simulation Object](https://github.com/argallmr/simprogs/wiki/Simulation-Object)
   * [Identifying Simulations](https://github.com/argallmr/simprogs/wiki/Identifying-Simulations)
-  * [Ceating the Simulation](https://github.com/argallmr/simprogs/wiki/Creating-the-Simulation-Object)
+  * [Creating the Simulation](https://github.com/argallmr/simprogs/wiki/Creating-the-Simulation-Object)
   * [Changing Simulations](https://github.com/argallmr/simprogs/wiki/Changing-Simulations)
   * [Scale-Size](https://github.com/argallmr/simprogs/wiki/Scale-Size)
   * [Coordinate Systems](https://github.com/argallmr/simprogs/wiki/Coordinate-Systems)
