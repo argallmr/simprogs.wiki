@@ -23,6 +23,8 @@ oSim.zrange = [-100, 100]
 win         = MrSim_ColorSlab(oSim, 'By', C_NAME='Ay')
 ```
 
+![By for simulation 'MiMe1836/By0.0'](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/mime1836-By00_t45_By_300x550-100z100.png)
+
 ## Units ##
 Now, say we want our units to be `di` instead of `de` (ion as opposed to electron inertial length). For this, use the `ION_SCALE` keyword. Notice that your _x_- and _z_- ranges must change by a factor of `1/sqrt(mi/me)`:
 
@@ -33,6 +35,8 @@ zrange = [-100, 100] / sqrt(1836)
 oSim   = MrSim_Create('mime1836/By00', time, /ION_SCALE, XRANGE=xrange, ZRANGE=zrange)
 win    = MrSim_ColorSlab(oSim, 'By', C_NAME='Ay')
 ```
+
+![Ion Scale: 'MiMe1836/By0.0'](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/mime1836-By00_t45_By_300x550-100z100_ion.png)
 
 Note that you can switch back and forth between ion and electron scales with the `SetScale` method. If the ASCII info file is available, you can retrieve the mass ratio from the `GetInfo` method.
 
@@ -73,6 +77,9 @@ To convert to from our current mangetopause coordinate system to one of the magn
 oSim.Coord_System = 'Magnetotail'
 win               = MrSim_ColorSlab(oSim, 'Jey', C_NAME='Ay')
 ```
+| Magnetopause  | Magnetotail  |
+|---------------|--------------|
+| ![Magnetopause Jey 'MiMe1836/By0.0'](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/mime1836-By00_t45_Jey_300x550-100z100_MP.png) | ![Magnetotail Jey 'MiMe1836/By0.0'](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/mime1836-By00_t45_Jey_300x550-100z100_tail.png) |
 
 Again, the _x_- and _z_-ranges have changed to reflect the new coordinate system:
 
