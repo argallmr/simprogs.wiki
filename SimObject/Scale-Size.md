@@ -9,7 +9,7 @@ oSim   = MrSim_Create('mime1836/By00', time, /ION_SCALE, XRANGE=xrange, ZRANGE=z
 win    = MrSim_ColorSlab(oSim, 'By', C_NAME='Ay')
 ```
 
-![Ion Scale: 'MiMe1836/By0.0'](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/mime1836-By00_t45_By_300x550-100z100_ion.png)
+![Ion Scale: 'MiMe1836/By0.0'](https://raw.githubusercontent.com/wiki/argallmr/simprogs/SimObject/images/mime1836-By00_t45_By_300x550-100z100_ion.png)
 
 You can switch back and forth between ion and electron scales with the `SetScale` method.
 
