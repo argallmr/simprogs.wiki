@@ -35,7 +35,7 @@ A quick visualization shows what the simulation looks like:
 oWin = MrSim_ColorSlab(oSim, 'Jey', C_NAME='Ay')
 ```
 
-![Jey 'Asymm-Large-2D-NEW'](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/asymm-large-2D-new_Jey_345x390-10z8.png)
+![Jey 'Asymm-Large-2D-NEW'](https://raw.githubusercontent.com/wiki/argallmr/simprogs/SimObject/images/asymm-large-2D-new_Jey_345x390-10z8.png)
 
 
 ## Cleaning up
