@@ -12,3 +12,4 @@
 * [Tutorials](https://github.com/argallmr/simprogs/wiki/Tutorials)
   * [Create an fMap file](https://github.com/argallmr/simprogs/wiki/fMap)
   * [Distribution Functions](https://github.com/argallmr/simprogs/wiki/Distribution-Functions)
+  * [Read 3D Field & Moment Data](https://github.com/argallmr/simprogs/wiki/Read-3D-gda-Files)
