@@ -17,6 +17,8 @@ oSim        = MrSim_Create('Asymm-3D', time, YRANGE=yrange, ORIENTATION=orientat
 win = MrSim_ColorSlab(oSim, 'Jey')
 ```
 
+![Jey in XZ Plane](https://raw.githubusercontent.com/wiki/argallmr/simprogs/SimObject/images/Asymm-3D_t108090_y425_Jey_0x850-175z175.png)
+
 Note that because we did not specify `[XZ]RANGE`, the entire simulation domain was displayed. When selecting a y-position at which to read the 2D data slice, `YRANGE[0]` is used. In this case, `YRANGE[0]=425`. Ranges are specified in units of _de_ unless the `ION_SCALE` property is set, in which case the units are _di_.
 
 ## XY-Plane
@@ -32,6 +34,8 @@ oSim.ZRange      = [2.4,  15.0]
 ;Display the data
 win = MrSim_ColorSlab(oSim, 'Jey')
 ```
+
+![Jey in XY Plane](https://raw.githubusercontent.com/wiki/argallmr/simprogs/SimObject/images/Asymm-3D_t108090_z2-4_Jey_0x850_0y850.png)
 
 ## YZ-Plane
 
@@ -51,3 +55,5 @@ win = MrSim_ColorSlab('Asymm-3D', name, time, $
                       XRANGE      = xrange, $
                       ZRANGE      = zrange)
 ```
+
+![Jey in YZ Plane](https://raw.githubusercontent.com/wiki/argallmr/simprogs/SimObject/images/Asymm-3D_t108090_x470_Jey_0y850-20z50.png)
