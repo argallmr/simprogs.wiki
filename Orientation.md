@@ -1,9 +1,9 @@
-# Orienatation
+# Orientation
 For simulations in 3D, images of data quantities can be visualized in the XY-, XZ-, and YZ-planes. This involves the `ORIENTATION` property. For this examples below, we will use the `'Asymm-3D'` simulation.
 
 ## XZ-Plane
 
-By default, `ORIENATATION='XZ'` so that data is shown in the reconnection plane. To specify the orientation explicitly, use the `ORIENTATION` keyword in `MrSim_Create`.
+By default, `ORIENTATION='XZ'` so that data is shown in the reconnection plane. To specify the orientation explicitly, use the `ORIENTATION` keyword in `MrSim_Create`.
 
 ```
 ;Create the Simulation Object
