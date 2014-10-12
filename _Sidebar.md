@@ -7,6 +7,7 @@
   * [Changing Simulations](https://github.com/argallmr/simprogs/wiki/Changing-Simulations)
   * [Scale-Size](https://github.com/argallmr/simprogs/wiki/Scale-Size)
   * [Coordinate Systems](https://github.com/argallmr/simprogs/wiki/Coordinate-Systems)
+  * [Orientation](https://github.com/argallmr/simprogs/wiki/Orientation)
   * [Forego the Object](https://github.com/argallmr/simprogs/wiki/Forego-the-Object)
 * [Adding Simulations](https://github.com/argallmr/simprogs/wiki/Adding-a-Simulation)
 * [Tutorials](https://github.com/argallmr/simprogs/wiki/Tutorials)
