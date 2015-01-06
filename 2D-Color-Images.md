@@ -1,4 +1,4 @@
-## 2D Color Plots
+# MrSim_ColorSlab
 
 2D color images are made using the `MrSim_ColorSlab` function. With this function, you can also overlay contours, vector fields, and horizontal and vertical lines.
 
@@ -204,7 +204,7 @@ win['Color Dng_e'] -> SetLayout, [2,1]
 win['Color By']    -> SetLayout, [2,2]
 win                -> TrimLayout
 
-;Increase space between images
+;Change space between images
 win.YGAP = 0.5
 win.XGAP = 19
 
