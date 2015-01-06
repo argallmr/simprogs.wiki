@@ -106,4 +106,8 @@ oWin = MrSim_eMap(theSim, type, bin_center, half_width, $
                   C_NAME     = 'Ay')
 ```
 
-The default window size is chosen to be a good fit for a square distribution array. If the number of columns does not equal the number of rows in the distribution array, try changing `XSIZE` and `YSIZE` to change the window size.
+The default window size is chosen to be a good fit for when `LAYOUT` is `NxN` (i.e. square). If the number of columns does not equal the number of rows in the distribution array, try changing `XSIZE` and `YSIZE` to change the window size.
+
+![eMap using individual locations](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/Asymm-Scan-By0_eMap_perp1-perp2_single.png)
+
+![2D view of nongyrotropy with distribution function locations highlighted.](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/Asymm-Scan-By0_eMap_Dng_single.png)
