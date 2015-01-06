@@ -11,6 +11,7 @@
   * [Forego the Object](https://github.com/argallmr/simprogs/wiki/Forego-the-Object)
 * [Adding Simulations](https://github.com/argallmr/simprogs/wiki/Adding-a-Simulation)
 * [Tutorials](https://github.com/argallmr/simprogs/wiki/Tutorials)
+  * [2D Color Images](https://github.com/argallmr/simprogs/wiki/2D-Color-Images)
   * [Create an fMap file](https://github.com/argallmr/simprogs/wiki/fMap)
   * [Distribution Functions](https://github.com/argallmr/simprogs/wiki/Distribution-Functions)
   * [Read 3D Field & Moment Data](https://github.com/argallmr/simprogs/wiki/Read-3D-gda-Files)
