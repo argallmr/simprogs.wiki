@@ -47,10 +47,7 @@ name   = 'Pe_xx'
 c_name = 'Ay'
 
 ;Create the plot
-win = MrSim_ColorSlab(theSim, name, $
-                      C_NAME = c_name, $
-                      XRANGE = xrange, $
-                      ZRANGE = zrange)
+win = MrSim_ColorSlab(theSim, name, C_NAME=c_name)
 ```
 
 
