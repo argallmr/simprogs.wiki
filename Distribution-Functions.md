@@ -20,11 +20,10 @@ Next, `MrSim_eMap` requires you to specify the simulation you want to use, `theS
 4. `half_width` - The half-width of each distribution. `[dx,dz]` for 2D simulations and `[dx,dy,dz]` for 3D simulations.
 
 For an array of distributions, you can also use the following keywords:
-* `NBINS`    - Number of velocity space bins to use when creating each distribution.
-* `LAYOUT`   - How the distributions in the arrays are distributed: [nCols, nRows]
+* `COORDS`   - Place the [x,z] coordinates on each distribution.
+* `CIRCLES`  - Draw isotropic circles on the distribution functions.
 * `HGAP`     - Horizontal space between distributions.
-* `VGAP`     - Vertical space between distributions.
-* `V_VA`     - Normalize velocities to the ion Alfven speed instead of the speed of light.
+* `LAYOUT`   - How the distributions in the arrays are distributed: [nCols, nRows]
 * `LOCATION` - Which bin is specified by `x` and `z`.
   * `1` - Upper-left
   * `2` - Upper-middle
@@ -35,16 +34,24 @@ For an array of distributions, you can also use the following keywords:
   * `7` - Bottom-left
   * `8` - Bottom-middle
   * `9` - Bottom-right
-* `XSIZE`    - Horizontal size of the window, in pixels. Default is 800.
-* `YSIZE`    - Vertical size of the window, in pixels. Default is 600.
+* `LOG`      - Log-scale the electron counts (color axis).
+* `NBINS`    - Number of velocity space bins to use when creating each distribution.
+* `RANGE`    - Electron count range (color axis)
+* `V_VA`     - Normalize velocities to the ion Alfven speed instead of the speed of light.
+* `VGAP`     - Vertical space between distributions.
+* `XSIZE`    - Horizontal size of the window, in pixels.
+* `YSIZE`    - Vertical size of the window, in pixels.
 
 ## Example of a Distribution Array
 
-Now for the example. Let us make an eMap of 25 distributions in a 5x5 grid, with each bin being 1x1de square and separated its neighbor by 0.5de. Each distribution will be made up of 100 velocity space bins. It is important to pass in the simulation object from before.
+Now for the example. Let us make an eMap of 25 distributions in a 5x5 grid, with each bin being 1x1de square and separated from its neighbor by 0.5de. Each distribution will be made up of 100 velocity space bins. It is important to pass in the simulation object from before.
 
 ```
-;Create the simulation object
-theSim = MrSim_Create('Asymm-Scan/By0', 28, XRANGE=[345,390], ZRANGE=[-10,8])
+;Describe the simulation
+theSim = 'Asymm-Scan/By0'
+time   = 28
+xrange = [345,390]
+zrange = [-10,8]
 
 ;Describe the eMap
 type       = 'Vperp1-Vperp2'
@@ -56,20 +63,50 @@ vgap       = 0.5
 hgap       = 0.5
 
 ;Create the eMap
-oWin = MrSim_eMap(theSim, type, bin_center, half_width, $
-                  NBINS      = nBins, $
-                  LAYOUT     = bin_layout, $
-                  HGAP       = hgap, $
-                  VGAP       = vgap, $
-                  IM_WIN     = cWin, $
-                  IM_NAME    = 'Dng_e', $
-                  C_NAME     = 'Ay')
+oWin = MrSim_eMap(theSim, type, bin_center, half_width, time, $
+                  NBINS  = nBins, $
+                  LAYOUT = bin_layout, $
+                  HGAP   = hgap, $
+                  VGAP   = vgap, $
+                  XRANGE = xrange, $
+                  ZRANGE = zrange)
 ```
-![eMap](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/asymm-scan-by0_t28_eMap_Vperp1-Vperp2_5x5_0367c00_loc5_1x1de_075bins.png)
+![eMap](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/asymm-scan-by0_eMap_vperp1-vperp2_5x5.png)
 
-You will notice the `IM_WIN`, `IM_NAME`, and `C_NAME` keywords. These are used to create a 2D overview image of the desired quantity (`'Dng_e'` in this case) with white boxes indicating where the distributions were taken. Contours of `'Ay'` are overlayed on the image. 
+## Example of Log-Scale with Specific Range
 
-![2D view of nongyrotropy with distribution functions highlighted.](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/asymm-scan-by0_t28_eMap_Dng_e_5x5_0367c00_loc5_1x1de_075bins.png)
+Next, we create the same set of distributions, but log-scaling the color range and log-scaling the color axis.
+
+```
+;Describe the simulation
+theSim = 'Asymm-Scan/By0'
+time   = 28
+xrange = [345,390]
+zrange = [-10,8]
+
+;Describe the eMap
+type       = 'Vperp1-Vperp2'
+nBins      = 100
+bin_layout = [5,5]
+bin_center = [367, 0]
+half_width = [0.5, 0.5]
+vgap       = 0.5
+hgap       = 0.5
+log        = 1
+range      = [1, 75]
+
+;Create the eMap
+oWin = MrSim_eMap(theSim, type, bin_center, half_width, time, $
+                  HGAP   = hgap, $
+                  LAYOUT = bin_layout, $
+                  LOG    = log, $
+                  NBINS  = nBins, $
+                  RANGE  = range, $
+                  VGAP   = vgap, $
+                  XRANGE = xrange, $
+                  ZRANGE = zrange)
+```
+![eMap](https://raw.githubusercontent.com/wiki/argallmr/simprogs/images/asymm-scan-by0_eMap_vperp1-vperp2_5x5_log-range.png)
 
 ## Example of Individual Distributions
 
